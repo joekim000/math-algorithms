@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GCD &amp; LCM Practice</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="./gcd.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Euclidean Algorithm: GCD, Co-Prime &amp; LCM</h1>
+    </header>
+
+    <main>
+      <p>
+        Enter two positive integers (1-1000) to step through the Euclidean algorithm,
+        check if they are co-prime, and find their LCM.
+      </p>
+
+      <form id="number-form">
+        <label for="user-number-a">First Number (a):</label>
+        <input type="number" id="user-number-a" required />
+
+        <label for="user-number-b">Second Number (b):</label>
+        <input type="number" id="user-number-b" required />
+
+        <button type="submit">Run Algorithm</button>
+        <button type="button" id="random-btn">Use Random Numbers</button>
+      </form>
+
+      <div id="output-screen"></div>
+    </main>
+  </body>
+</html>
